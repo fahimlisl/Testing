@@ -1,0 +1,26 @@
+[
+  { 
+  "id":1,
+  "name": "lorem5",
+  "price":0,
+  "category":"Free",
+  "iamge":"https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.istockphoto.com%2Fphotos%2Fbook-single-object&psig=AOvVaw2hbMvdKJbPiaSBR6zmZ4WO&ust=1719511508578000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCPDL1qTt-YYDFQAAAAAdAAAAABAE"},
+  { 
+  "id":2,
+  "name": "lorem5",
+  "price":0,
+  "category":"Free",
+  "iamge":"https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.istockphoto.com%2Fphotos%2Fbook-single-object&psig=AOvVaw2hbMvdKJbPiaSBR6zmZ4WO&ust=1719511508578000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCPDL1qTt-YYDFQAAAAAdAAAAABAE"},
+  { 
+  "id":3,
+  "name": "lorem5",
+  "price":0,
+  "category":"Free",
+  "iamge":"https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.istockphoto.com%2Fphotos%2Fbook-single-object&psig=AOvVaw2hbMvdKJbPiaSBR6zmZ4WO&ust=1719511508578000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCPDL1qTt-YYDFQAAAAAdAAAAABAE"},
+  { 
+  "id":4,
+  "name": "lorem5",
+  "price":200,
+  "category":"Food",
+  "iamge":"https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.istockphoto.com%2Fphotos%2Fbook-single-object&psig=AOvVaw2hbMvdKJbPiaSBR6zmZ4WO&ust=1719511508578000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCPDL1qTt-YYDFQAAAAAdAAAAABAE"}
+]
